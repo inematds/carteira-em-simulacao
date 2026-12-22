@@ -1,0 +1,36 @@
+{
+  "capital_inicial": "1000",
+  "patrimonio_final": "1045",
+  "ativo_referencia": "REF",
+  "referencia_final": "1020.00",
+  "retorno_liquido_pct": "4.5",
+  "retorno_referencia_pct": "2.00",
+  "diferenca_pp": "2.50",
+  "pior_queda_pct": "18.26484018264840182648401826",
+  "operacoes": 1,
+  "custo_total": "5",
+  "custo_pct_capital": "0.5",
+  "decisoes_sem_motivo": [],
+  "serie_diaria": [
+    {
+      "data": "2026-01-05",
+      "carteira": "995",
+      "referencia": "1000"
+    },
+    {
+      "data": "2026-01-06",
+      "carteira": "1095",
+      "referencia": "1010.00"
+    },
+    {
+      "data": "2026-01-07",
+      "carteira": "895",
+      "referencia": "1000"
+    },
+    {
+      "data": "2026-01-08",
+      "carteira": "1045",
+      "referencia": "1020.00"
+    }
+  ]
+}

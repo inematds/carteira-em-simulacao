@@ -1,0 +1,5 @@
+data,ativo,operacao,quantidade,motivo
+2026-01-05,LAB,compra,50,Abrir na primeira sessão
+2026-01-06,LAB,venda,50,Sair na segunda sessão
+2026-01-07,LAB,compra,50,
+2026-01-08,LAB,venda,50,Sair na última sessão

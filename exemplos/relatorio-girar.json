@@ -1,0 +1,44 @@
+{
+  "capital_inicial": "1000",
+  "patrimonio_final": "1230",
+  "ativo_referencia": "REF",
+  "referencia_final": "1020.00",
+  "retorno_liquido_pct": "23",
+  "retorno_referencia_pct": "2.00",
+  "diferenca_pp": "21.00",
+  "pior_queda_pct": "0.5",
+  "operacoes": 4,
+  "custo_total": "20",
+  "custo_pct_capital": "2",
+  "decisoes_sem_motivo": [
+    {
+      "linha_csv": 4,
+      "data": "2026-01-07",
+      "ativo": "LAB",
+      "operacao": "compra",
+      "quantidade": "50"
+    }
+  ],
+  "serie_diaria": [
+    {
+      "data": "2026-01-05",
+      "carteira": "995",
+      "referencia": "1000"
+    },
+    {
+      "data": "2026-01-06",
+      "carteira": "1090",
+      "referencia": "1010.00"
+    },
+    {
+      "data": "2026-01-07",
+      "carteira": "1085",
+      "referencia": "1000"
+    },
+    {
+      "data": "2026-01-08",
+      "carteira": "1230",
+      "referencia": "1020.00"
+    }
+  ]
+}
