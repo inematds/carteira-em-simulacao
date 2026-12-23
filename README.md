@@ -12,6 +12,8 @@ Você quer saber como as decisões de um agente se comparam a um índice mantido
 
 [Guia e trilha de aprendizado](https://inematds.github.io/carteira-em-simulacao/guia/) · [Construir do zero](PLAYBOOK.md) · [Simulador](simulador.py)
 
+🎬 Vídeo: https://www.youtube.com/watch?v=W00R4GIyat8 (Short, 51 s: quanto o agente gastou em taxas? Exemplo com dados fictícios)
+
 **Pedido para começar com a sua IA:** Leia este repositório, rode os três exemplos com dados fictícios e compare o saldo final, a referência, as taxas e a pior queda. Mostre quais decisões ficaram sem justificativa escrita. Mantenha tudo no computador.
 
 ## Instalação técnica

@@ -12,6 +12,8 @@ You want to see how an agent’s decisions compare with holding an index from st
 
 [Guide and learning path](https://inematds.github.io/carteira-em-simulacao/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Simulator](simulador.py)
 
+🎬 Video: https://www.youtube.com/watch?v=W00R4GIyat8 (Short, 51 s, in Portuguese: how much did the agent spend on fees? Example with fictional data)
+
 **Prompt to get started with your AI:** Read this repository, run the three examples with fictional data, and compare the final balance, benchmark, fees, and maximum drawdown. Show which decisions have no written rationale. Keep everything on the computer. The kit’s responses are in Portuguese. Translate them into English for me.
 
 ## Before you start

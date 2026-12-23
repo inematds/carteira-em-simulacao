@@ -12,6 +12,8 @@ Quieres saber cómo se comparan las decisiones de un agente con seguir un índic
 
 [Guía y ruta de aprendizaje](https://inematds.github.io/carteira-em-simulacao/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Simulador](simulador.py)
 
+🎬 Video: https://www.youtube.com/watch?v=W00R4GIyat8 (Short, 51 s, en portugués: ¿cuánto gastó el agente en comisiones? Ejemplo con datos ficticios)
+
 **Solicitud para empezar con tu IA:** Lee este repositorio, ejecuta los tres ejemplos con datos ficticios y compara el saldo final, la referencia, las comisiones y la peor caída. Muestra qué decisiones quedaron sin justificación escrita. Mantén todo en la computadora. Las respuestas del kit están en portugués. Tradúcelas al español para la persona que lo usa.
 
 ## Instalación técnica
