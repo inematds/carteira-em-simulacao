@@ -20,6 +20,22 @@ You want to see how an agent’s decisions compare with holding an index from st
 
 The kit’s output is in Portuguese.
 
+## What’s in the kit
+
+This kit helps you evaluate an agent’s recorded decisions, account for the fee on each trade, and compare the results with holding an index from start to finish. Here’s what you get:
+
+**The main components**
+
+- **[Portfolio simulator](simulador.py)**: replays the recorded buys and sells, deducts a flat fee on each trade, and shows the daily balance alongside the index.
+- **[Simulated price table](exemplos/precos.csv)**: lists prices for a fictional asset and the benchmark index across four trading sessions.
+- **[Three decision logs](exemplos)**: show what each sample rule did, including the date, quantity, and reason when one was recorded. One buy intentionally has no reason on record.
+
+**What else is included**
+
+- **[Three sample reports](exemplos)**: show the final balance, biggest drop from a previous peak, total fees, and decisions with no written explanation so you can compare them with your own run.
+- **[Build-from-scratch guide](PLAYBOOK.en.md)**: walks you through building the simulation step by step and includes a ready-to-use prompt for your AI to recreate the program.
+- **[Verification tests](tests/test_simulador.py)**: use 12 test cases to verify the calculations and check that the simulator rejects problems like insufficient cash, missing prices, or invalid numbers.
+
 ## Technical setup
 
 Python 3.12.3 was verified on Linux on 22/12/2026. No additional packages or account are required. Download the code at https://github.com/inematds/carteira-em-simulacao.

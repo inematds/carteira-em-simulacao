@@ -16,6 +16,22 @@ Quieres saber cómo se comparan las decisiones de un agente con seguir un índic
 
 **Solicitud para empezar con tu IA:** Lee este repositorio, ejecuta los tres ejemplos con datos ficticios y compara el saldo final, la referencia, las comisiones y la peor caída. Muestra qué decisiones quedaron sin justificación escrita. Mantén todo en la computadora. Las respuestas del kit están en portugués. Tradúcelas al español para la persona que lo usa.
 
+## Qué incluye el kit
+
+Este kit te ayuda a evaluar las decisiones registradas de un agente, descontar la comisión de cada operación y comparar el resultado con el de seguir un índice sin hacer cambios. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Simulador de cartera](simulador.py)**: reproduce las compras y ventas registradas, descuenta la comisión fija de cada operación y muestra el saldo día a día junto al índice.
+- **[Tabla de precios ficticios](exemplos/precos.csv)**: incluye cuatro sesiones (días de negociación) con los precios de un activo ficticio y del índice de referencia.
+- **[Tres registros de decisiones](exemplos)**: muestran tres reglas de ejemplo, con la fecha, la cantidad y el motivo cuando se anotó. En una compra se dejó el motivo sin anotar a propósito.
+
+**Qué más incluye**
+
+- **[Tres informes listos para consultar](exemplos)**: muestran el saldo final, la mayor caída desde un máximo anterior, el total de comisiones y las decisiones sin justificación escrita, para que compares esos resultados con los de tu propia ronda.
+- **[Manual para construir el simulador desde cero](PLAYBOOK.es.md)**: te enseña a armar la simulación paso a paso e incluye un pedido listo para que tu IA vuelva a crear el programa.
+- **[Pruebas de verificación](tests/test_simulador.py)**: comprueban en 12 casos que las cuentas sean correctas y que el programa rechace operaciones con errores, como efectivo insuficiente, un precio faltante o un número inválido.
+
 ## Instalación técnica
 
 Python 3.12.3 verificado en Linux el 22/12/2026. No se necesitan paquetes adicionales ni una cuenta. La dirección para descargar el código es https://github.com/inematds/carteira-em-simulacao.

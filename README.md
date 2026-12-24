@@ -16,6 +16,22 @@ Você quer saber como as decisões de um agente se comparam a um índice mantido
 
 **Pedido para começar com a sua IA:** Leia este repositório, rode os três exemplos com dados fictícios e compare o saldo final, a referência, as taxas e a pior queda. Mostre quais decisões ficaram sem justificativa escrita. Mantenha tudo no computador.
 
+## O que vem no kit
+
+Este kit serve para você medir as decisões registradas de um agente, com a tarifa de cada operação descontada, e comparar o resultado com um índice parado. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Simulador da carteira](simulador.py)**: refaz as compras e vendas registradas, desconta a tarifa fixa de cada uma e mostra o saldo dia a dia ao lado do índice.
+- **[Tabela de preços fictícios](exemplos/precos.csv)**: traz quatro sessões (dias de negociação) com os preços de um ativo inventado e do índice de comparação.
+- **[Três registros de decisões](exemplos)**: mostram três regras de exemplo, com data, quantidade e motivo quando registrado; uma compra está sem motivo, de propósito.
+
+**O que vem junto**
+
+- **[Três relatórios prontos](exemplos)**: mostram saldo final, pior queda, total de tarifas e decisões sem motivo escrito, para você comparar com a sua rodada.
+- **[Manual para construir do zero](PLAYBOOK.md)**: ensina a montar a simulação passo a passo e traz um pedido pronto para a sua IA refazer o programa.
+- **[Testes de conferência](tests/test_simulador.py)**: conferem em 12 casos as contas e a recusa de erros, como falta de dinheiro, preço ausente ou número inválido.
+
 ## Instalação técnica
 
 Python 3.12.3 verificado em Linux em 22/12/2026. Sem pacotes adicionais ou conta. O endereço para baixar o código é https://github.com/inematds/carteira-em-simulacao.
