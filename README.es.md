@@ -16,6 +16,13 @@ Quieres saber cómo se comparan las decisiones de un agente con seguir un índic
 
 **Solicitud para empezar con tu IA:** Lee este repositorio, ejecuta los tres ejemplos con datos ficticios y compara el saldo final, la referencia, las comisiones y la peor caída. Muestra qué decisiones quedaron sin justificación escrita. Mantén todo en la computadora. Las respuestas del kit están en portugués. Tradúcelas al español para la persona que lo usa.
 
+## Cuánto cuesta
+
+Nada: la guía y el kit son gratuitos, y la simulación se ejecuta en tu computadora solo con Python, sin cuenta y sin cobro por uso. La IA es opcional: si le pegas la solicitud lista, gastas el límite del plan que ya tienes. ¿Precio del plan? Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Con la solicitud lista, ejecuta los ejemplos, compara los resultados o rehace el simulador. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El simulador lee las tablas, descuenta la comisión ficticia y compara con el índice. Las pruebas verifican las cuentas. Todo se ejecuta en Python, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a evaluar las decisiones registradas de un agente, descontar la comisión de cada operación y comparar el resultado con el de seguir un índice sin hacer cambios. Para eso, recibes lo siguiente:

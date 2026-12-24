@@ -20,6 +20,13 @@ You want to see how an agent’s decisions compare with holding an index from st
 
 The kit’s output is in Portuguese.
 
+## How much it costs
+
+Nothing: the guide and the kit are free, and the simulation runs on your computer using only Python, with no account and no usage charges. AI is optional: if you paste the ready-made prompt into it, you use the limit of the plan you already have. Plan pricing? Check the price on the official website.
+
+- **🧠 AI:** Optional. With the ready-made prompt, it runs the examples, compares the results, or rebuilds the simulator. This uses your plan's limit.
+- **⚙️ Software, no AI:** The simulator reads the tables, deducts the fictional fee, and compares the result with the index. The tests check the math. Everything runs in Python, without using AI.
+
 ## What’s in the kit
 
 This kit helps you evaluate an agent’s recorded decisions, account for the fee on each trade, and compare the results with holding an index from start to finish. Here’s what you get:

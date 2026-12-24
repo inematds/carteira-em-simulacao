@@ -16,6 +16,13 @@ Você quer saber como as decisões de um agente se comparam a um índice mantido
 
 **Pedido para começar com a sua IA:** Leia este repositório, rode os três exemplos com dados fictícios e compare o saldo final, a referência, as taxas e a pior queda. Mostre quais decisões ficaram sem justificativa escrita. Mantenha tudo no computador.
 
+## Quanto custa
+
+Nada: o guia e o kit são gratuitos, e a simulação roda no seu computador só com Python, sem conta e sem cobrança por uso. A IA é opcional: se você colar nela o pedido pronto, gasta o limite do plano que já tem. Preço do plano? Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Com o pedido pronto, ela roda os exemplos, compara os resultados ou refaz o simulador. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O simulador lê as tabelas, desconta a tarifa fictícia e compara com o índice. Os testes conferem as contas. Tudo roda em Python, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você medir as decisões registradas de um agente, com a tarifa de cada operação descontada, e comparar o resultado com um índice parado. Para isso, você recebe:
